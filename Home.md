@@ -7,3 +7,6 @@ At the moment, I have covered :
 '1. The Geometry of Linear Equations', as of 6 February 2026.
 
 '2. Elimination with Matrices', as of 7 February 2026.
+
+
+I am also following this Linear Algebra course as well from [Skancity Academy](https://www.youtube.com/playlist?list=PLInywrvFyvq4IE-nW-ikwkZ2v81n31HQX)
